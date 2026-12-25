@@ -1,0 +1,16 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.gb
+*.gbc
+*.sav
+*.xdelta
+# 글꼴·외부 실행 파일
+*.ttf
+*.otf
+*.bdf
+*.exe
+*.dll
+*.zip
+tools/font/
+# 파이썬
+__pycache__/
+*.pyc

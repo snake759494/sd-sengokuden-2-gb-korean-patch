@@ -1,0 +1,17 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-25",
+ "game": "SD Sengokuden 2 - Tenka Touitsu Hen (Japan) / Game Boy",
+ "asset": "SD_Sengokuden2_GB_KO_v1.0.xdelta",
+ "asset_size": 16890,
+ "asset_sha256": "08a393473b0dba1db93ae055b2d9df253dfe58414a8d0d623c8bc307caff4891",
+ "xdelta_options": "xdelta3 -e -0 (no compression)",
+ "source_rom_size": 262144,
+ "source_rom_crc32": "5b7c6faa",
+ "source_rom_md5": "27b8724d17aaba0ffb4d3b8d79cde2ac",
+ "source_rom_sha1": "4494a8a9f960c55b056b12d2d2760cc976e36e17",
+ "source_rom_sha256": "217d12577ff95331768a7eb072e92a76c8718352a58b80605de28e354c073608",
+ "result_rom_size": 262144,
+ "result_rom_md5": "4fcdc0014774fb4e65ebeb2df3e8fa69",
+ "result_rom_sha256": "5467be87122e2d5a51b78179ceeb237641526943353d12315641988a91403831"
+}
